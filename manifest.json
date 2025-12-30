@@ -1,0 +1,18 @@
+
+{
+  "name": "MK AI",
+  "short_name": "MK AI",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "description": "The ultimate AI assistant by Mohtashim Khan.",
+  "icons": [
+    {
+      "src": "https://ui-avatars.com/api/?name=MK&background=6366f1&color=fff&size=512",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

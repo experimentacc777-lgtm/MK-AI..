@@ -1,0 +1,9 @@
+{
+  "name": "MK AI",
+  "description": "The ultimate AI assistant by Mohtashim Khan. Generate images, analyze files, and chat in one seamless experience.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
